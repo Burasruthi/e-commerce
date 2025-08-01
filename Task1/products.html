@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        .left img{
+            height: 50px;
+            width: 50px;
+            border-radius: 100%;
+        }
+        .topbar{
+            height: 70px;
+            background-color: orange;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+         .left{
+            display: flex;
+            margin-left: 50px;
+            justify-content: space-between;
+            align-items: center;
+            gap: 20px;
+        }
+        .btn{
+            height: 30px;
+            width: 120px;
+            background-color: blue;
+            padding: 5px;
+            margin-right: 20px;
+            border-radius: 5px;
+            text-align: center;
+        }
+        a{
+            text-decoration: none;
+            color: white;
+        }
+        .cards{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 20px;
+            
+        }
+        .inner-cards img{
+            height: 200px;
+            width: 200px;
+            border: 2px solid rgb(160, 158, 156);
+
+        }
+        .inner-cards{
+            border: 3px solid rgb(187, 123, 70);
+            border-radius: 5px;
+        
+        }
+        .inner-cards:hover{
+            box-shadow: 5px 10px 18px #a89c9c;
+        }
+    </style>
+</head>
+<body>
+    <div class="topbar">
+        <div class="left">
+            <img src="https://png.pngtree.com/png-vector/20220207/ourmid/pngtree-e-letter-logo-ecommerce-shop-store-design-png-image_4381099.png">
+            <h2>E-commerce</h2>
+        </div>
+        <div class="btn">
+            <a href="index.html">Back To Home</a>
+        </div>
+    </div>
+    <div>
+        <h1 style="text-align: center; padding-top: 50px; font-size: 50px;">Products</h1>
+    </div>
+    <div class="cards">
+        <div class="inner-cards">
+            <img src="https://5.imimg.com/data5/SELLER/Default/2023/7/323356025/UR/EQ/WS/192140499/safeimagekit-resized-img-3--500x500.png">
+            <p>Casual shoes for men</p>
+            <span>600</span><br>
+            <button>Buy Now</button>
+            <button>Add To Cart</button>
+        </div>
+         <div class="inner-cards">
+            <img src="https://5.imimg.com/data5/SELLER/Default/2023/7/323356025/UR/EQ/WS/192140499/safeimagekit-resized-img-3--500x500.png">
+            <p>Casual shoes for men</p>
+            <span>600</span>
+            <button>Buy Now</button>
+            <button>Add To Cart</button>
+        </div>
+         <div class="inner-cards">
+            <img src="https://5.imimg.com/data5/SELLER/Default/2023/7/323356025/UR/EQ/WS/192140499/safeimagekit-resized-img-3--500x500.png">
+            <p>Casual shoes for men</p>
+            <span>600</span>
+            <button>Buy Now</button>
+            <button>Add To Cart</button>
+
+        </div>
+         <div class="inner-cards">
+            <img src="https://5.imimg.com/data5/SELLER/Default/2023/7/323356025/UR/EQ/WS/192140499/safeimagekit-resized-img-3--500x500.png">
+            <p>Casual shoes for men</p>
+            <span>600</span>
+            <button>Buy Now</button>
+            <button>Add To Cart</button>
+
+        </div>
+    </div>
+</body>
+</html>
